@@ -131,6 +131,7 @@ git rebase -i HEAD~n                # Interactive rebase
 git merge --no-ff <branch>          # Keep merge history
 git remote rename origin upstream   # Rename remote
 git remote set-url origin <new-url> # Change remote URL
+git remote set-url origin git@github.com:USER/REPO.git # HTTPS -> SSH
 
 
 # --- Bereits existierendes Repository von `master` auf `main` umstellen ---
@@ -139,3 +140,6 @@ git push -u origin main             # Neuen Branch pushen
 gh repo edit --default-branch main  # GitHub Default-Branch ändern (CLI)
 git push origin --delete master     # Alten `master` Branch löschen
 ```
+
+> Remote von HTTPS auf SSH umstellen (kein Passwort mehr): siehe [[Git Remote von HTTPS auf SSH umstellen]]
+> Commit-Nachrichten: siehe [[Git Commit Messages]]

@@ -47,5 +47,6 @@ git config --global url."git@github.com:".insteadOf "https://github.com/"
 
 
 ## Verwandte Themen
-- [[]]
-- [[]]
+- [[Git Cheatsheet]]
+- [[Git Tutorial - CLI]]
+- [[Git Commit Messages]]
